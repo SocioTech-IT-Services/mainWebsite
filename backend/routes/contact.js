@@ -7,10 +7,10 @@ const DB_READY = true;
 
 router.post('/', async (req, res) => {
     try {
-        const { name, email, message } = req.body;
+        const { name, email, companyName, interestedIn, message } = req.body;
         
         if (!name || !email || !message) {
-            return res.status(400).json({ error: 'All fields are required' });
+            return res.status(400).json({ error: 'Name, email, and message are required' });
         }
 
         if (!DB_READY) {
@@ -22,6 +22,8 @@ router.post('/', async (req, res) => {
             data: {
                 name,
                 email,
+                companyName,
+                interestedIn,
                 message
             }
         });

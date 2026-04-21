@@ -3,7 +3,8 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Hexagon } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 export default function Navbar() {
@@ -20,6 +21,7 @@ export default function Navbar() {
   const links = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
+    { name: "Automation Cases", path: "/automation-cases" },
     { name: "About", path: "/about" },
     { name: "Contact", path: "/contact" },
   ];
@@ -32,9 +34,9 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 group">
-          <Hexagon className="text-neon-purple group-hover:text-neon-blue transition-colors duration-300" size={28} />
-          <span className="text-xl font-bold tracking-tight">SOCIOTECH</span>
+        <Link href="/" className="flex items-center gap-3 group">
+          <Image src="/logo.png" alt="SocioTech Logo" width={40} height={40} className="object-contain" />
+          <span className="text-xl font-bold tracking-tight leading-none mt-1">SOCIOTECH</span>
         </Link>
 
         {/* Desktop Nav */}
@@ -51,7 +53,7 @@ export default function Navbar() {
             </Link>
           ))}
           <Link href="/auth">
-            <button className="px-5 py-2 rounded-full border border-border-glass hover:bg-white hover:text-black transition-all duration-300 text-sm font-medium">
+            <button className="px-5 py-2 rounded-full border border-white hover:bg-black hover:text-white transition-all duration-300 text-sm font-medium">
               Login
             </button>
           </Link>
@@ -73,7 +75,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 w-full glass-panel border-t border-border-glass py-4 md:hidden flex flex-col items-center gap-4 shadow-2xl"
+            className="absolute top-full left-0 w-full glass-panel border-t border-white py-4 md:hidden flex flex-col items-center gap-4 shadow-2xl"
           >
             {links.map((link) => (
               <Link

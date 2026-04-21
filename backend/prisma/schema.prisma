@@ -18,9 +18,11 @@ model User {
 }
 
 model ContactMessage {
-  id        String   @id @default(uuid())
-  name      String
-  email     String
-  message   String
-  createdAt DateTime @default(now())
+  id           String   @id @default(uuid())
+  name         String
+  email        String
+  companyName  String?
+  interestedIn String?
+  message      String
+  createdAt    DateTime @default(now())
 }

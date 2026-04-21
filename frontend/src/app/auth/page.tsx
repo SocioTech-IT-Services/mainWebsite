@@ -91,7 +91,7 @@ export default function AuthPage() {
                   value={formData.name}
                   onChange={handleChange}
                   required={!isLogin}
-                  className="w-full bg-black/50 border border-border-glass rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-purple transition-colors"
+                  className="w-full bg-black border border-white rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-purple transition-colors"
                   placeholder="John Doe"
                 />
               </motion.div>
@@ -106,7 +106,7 @@ export default function AuthPage() {
               value={formData.email}
               onChange={handleChange}
               required
-              className="w-full bg-black/50 border border-border-glass rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-purple transition-colors"
+              className="w-full bg-black border border-white rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-purple transition-colors"
               placeholder="you@example.com"
             />
           </div>
@@ -119,7 +119,7 @@ export default function AuthPage() {
               value={formData.password}
               onChange={handleChange}
               required
-              className="w-full bg-black/50 border border-border-glass rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-purple transition-colors"
+              className="w-full bg-black border border-white rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-purple transition-colors"
               placeholder="••••••••"
             />
           </div>
@@ -127,7 +127,7 @@ export default function AuthPage() {
           <button 
             type="submit" 
             disabled={loading}
-            className="mt-4 w-full bg-white text-black font-semibold rounded-lg py-3 hover:bg-gray-200 transition-colors flex justify-center items-center gap-2"
+            className="mt-4 w-full bg-black text-black font-semibold rounded-lg py-3 hover:bg-gray-200 transition-colors flex justify-center items-center gap-2"
           >
             {loading ? <Loader2 className="animate-spin text-black" size={20} /> : (isLogin ? "Sign In" : "Register")}
           </button>

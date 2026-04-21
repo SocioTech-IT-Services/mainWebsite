@@ -84,7 +84,7 @@ export default function ServicesPage() {
               <div className="w-full md:w-2/3 text-center md:text-left">
                 <h2 className="text-3xl font-bold mb-4 text-white">{service.title}</h2>
                 <p className="text-gray-400 text-lg leading-relaxed">{service.desc}</p>
-                <button className="mt-8 px-6 py-3 border border-border-glass rounded-full text-white hover:bg-white/10 transition-colors">
+                <button className="mt-8 px-6 py-3 border border-white rounded-full text-white hover:bg-black transition-colors">
                   Learn more
                 </button>
               </div>
