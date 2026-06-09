@@ -28,8 +28,7 @@ export default function AuthPage() {
 
     try {
       const endpoint = isLogin ? "/api/auth/login" : "/api/auth/register";
-      // We assume backend runs on port 5000 in dev
-      const res = await fetch(`http://localhost:5000${endpoint}`, {
+      const res = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
